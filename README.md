@@ -1,4 +1,4 @@
-# Code Quality Analyzer
+# CQA - Code Quality Analyzer
 
 This project provides automated analysis and grouping of code quality for Python and JavaScript projects. It collects code from GitHub, extracts important metrics, and uses clustering to categorize files. The approach uses unsupervised learning due to the lack of labeled data.
 
